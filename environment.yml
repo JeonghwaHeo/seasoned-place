@@ -1,0 +1,14 @@
+name: seasoned-place
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pyyaml
+  - openpyxl
+  - pillow
+  - pip
+  - pip:
+      - warp-lang>=1.9

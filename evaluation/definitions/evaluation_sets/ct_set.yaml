@@ -1,0 +1,458 @@
+description: 'CT set: CT1 sessions and CT2 pairs (p = earlier session, c = later session).'
+places:
+  office:
+    sessions:
+    - session: DAY_00/EVENT_01_OFF
+      capture: SPARSE
+    - session: DAY_01/EVENT_02_MEETING
+      capture: SPARSE
+    - session: DAY_01/EVENT_04_CLEANUP
+      capture: SPARSE
+    - session: DAY_02/EVENT_10_OFF
+      capture: SPARSE
+    - session: DAY_03/EVENT_03_MEAL
+      capture: SPARSE
+    - session: DAY_03/EVENT_04_CLEANUP
+      capture: SPARSE
+    - session: DAY_03/EVENT_07_SNACK
+      capture: SPARSE
+    - session: DAY_03/EVENT_08_EXPERIMENT
+      capture: SPARSE
+    - session: DAY_03/EVENT_09_WRAPUP
+      capture: SPARSE
+    - session: DAY_03/EVENT_10_OFF
+      capture: SPARSE
+    - session: DAY_04/EVENT_01_WORK
+      capture: SPARSE
+    - session: DAY_04/EVENT_05_RESEARCH
+      capture: SPARSE
+    - session: DAY_04/EVENT_07_EXPERIMENT
+      capture: SPARSE
+    - session: DAY_05/EVENT_03_MEAL
+      capture: SPARSE
+    - session: DAY_05/EVENT_09_RESEARCH
+      capture: SPARSE
+    - session: DAY_06/EVENT_01_WORK
+      capture: SPARSE
+    - session: DAY_06/EVENT_02_MEETING
+      capture: SPARSE
+    - session: DAY_07/EVENT_04_CLEANUP
+      capture: SPARSE
+    - session: DAY_07/EVENT_05_RESEARCH
+      capture: SPARSE
+    - session: DAY_07/EVENT_09_EXPERIMENT
+      capture: SPARSE
+    - session: DAY_07/EVENT_10_OFF
+      capture: SPARSE
+    - session: DAY_08/EVENT_01_WORK
+      capture: SPARSE
+    - session: DAY_08/EVENT_05_RESEARCH
+      capture: SPARSE
+    - session: DAY_08/EVENT_06_EXPERIMENT
+      capture: SPARSE
+    - session: DAY_08/EVENT_09_WRAPUP
+      capture: SPARSE
+    - session: DAY_08/EVENT_10_OFF
+      capture: SPARSE
+    - session: DAY_09/EVENT_02_MEETING
+      capture: SPARSE
+    - session: DAY_09/EVENT_05_EXPERIMENT
+      capture: SPARSE
+    - session: DAY_09/EVENT_06_EXPERIMENT
+      capture: SPARSE
+    - session: DAY_10/EVENT_02_MEETING
+      capture: SPARSE
+    - session: DAY_10/EVENT_03_MEAL
+      capture: SPARSE
+    - session: DAY_10/EVENT_07_SNACK
+      capture: SPARSE
+    - session: DAY_15/EVENT_00_OFF
+      capture: SPARSE
+    - session: DAY_15/EVENT_02_EXPERIMENT
+      capture: SPARSE_P132
+    - session: DAY_15/EVENT_04_CLEANUP
+      capture: SPARSE_P321
+    - session: DAY_15/EVENT_07_MEETING
+      capture: SPARSE_P321
+    - session: DAY_15/EVENT_08_RESEARCH
+      capture: SPARSE_P213
+    - session: DAY_16/EVENT_01_WORK
+      capture: SPARSE_P132
+    - session: DAY_16/EVENT_02_MEETING
+      capture: SPARSE_P312
+    - session: DAY_16/EVENT_04_CLEANUP
+      capture: SPARSE_P213
+    - session: DAY_16/EVENT_08_RESEARCH
+      capture: SPARSE_P132
+    - session: DAY_16/EVENT_10_OFF
+      capture: SPARSE_P123
+    - session: DAY_25/EVENT_00_OFF
+      capture: SPARSE_P213
+    - session: DAY_25/EVENT_02_MEETING
+      capture: SPARSE_P321
+    - session: DAY_25/EVENT_04_CLEANUP
+      capture: SPARSE_P312
+    - session: DAY_25/EVENT_08_RESEARCH
+      capture: SPARSE_P132
+    - session: DAY_30/EVENT_02_MEETING
+      capture: SPARSE_P123
+    - session: DAY_30/EVENT_03_MEAL
+      capture: SPARSE_P321
+    - session: DAY_30/EVENT_08_EXPERIMENT
+      capture: SPARSE_P132
+    - session: DAY_30/EVENT_10_OFF
+      capture: SPARSE_P213
+    pairs:
+    - pair: pair_01
+      p: DAY_01/EVENT_04_CLEANUP
+      c: DAY_03/EVENT_04_CLEANUP
+      category: same_event_type
+    - pair: pair_02
+      p: DAY_03/EVENT_03_MEAL
+      c: DAY_03/EVENT_04_CLEANUP
+      category: consecutive_sessions
+    - pair: pair_03
+      p: DAY_02/EVENT_10_OFF
+      c: DAY_03/EVENT_07_SNACK
+      category: different_event_types
+    - pair: pair_04
+      p: DAY_03/EVENT_07_SNACK
+      c: DAY_03/EVENT_08_EXPERIMENT
+      category: consecutive_sessions
+    - pair: pair_05
+      p: DAY_03/EVENT_10_OFF
+      c: DAY_04/EVENT_01_WORK
+      category: consecutive_sessions
+    - pair: pair_06
+      p: DAY_01/EVENT_02_MEETING
+      c: DAY_04/EVENT_07_EXPERIMENT
+      category: different_event_types
+    - pair: pair_07
+      p: DAY_03/EVENT_03_MEAL
+      c: DAY_05/EVENT_03_MEAL
+      category: same_event_type
+    - pair: pair_08
+      p: DAY_04/EVENT_05_RESEARCH
+      c: DAY_05/EVENT_09_RESEARCH
+      category: same_event_type
+    - pair: pair_09
+      p: DAY_03/EVENT_04_CLEANUP
+      c: DAY_06/EVENT_01_WORK
+      category: different_event_types
+    - pair: pair_10
+      p: DAY_04/EVENT_01_WORK
+      c: DAY_06/EVENT_01_WORK
+      category: same_event_type
+    - pair: pair_11
+      p: DAY_01/EVENT_02_MEETING
+      c: DAY_06/EVENT_02_MEETING
+      category: same_event_type
+    - pair: pair_12
+      p: DAY_06/EVENT_01_WORK
+      c: DAY_06/EVENT_02_MEETING
+      category: consecutive_sessions
+    - pair: pair_13
+      p: DAY_03/EVENT_09_WRAPUP
+      c: DAY_07/EVENT_05_RESEARCH
+      category: different_event_types
+    - pair: pair_14
+      p: DAY_07/EVENT_04_CLEANUP
+      c: DAY_07/EVENT_05_RESEARCH
+      category: consecutive_sessions
+    - pair: pair_15
+      p: DAY_05/EVENT_03_MEAL
+      c: DAY_07/EVENT_10_OFF
+      category: different_event_types
+    - pair: pair_16
+      p: DAY_07/EVENT_09_EXPERIMENT
+      c: DAY_07/EVENT_10_OFF
+      category: consecutive_sessions
+    - pair: pair_17
+      p: DAY_00/EVENT_01_OFF
+      c: DAY_08/EVENT_05_RESEARCH
+      category: different_event_types
+    - pair: pair_18
+      p: DAY_07/EVENT_09_EXPERIMENT
+      c: DAY_08/EVENT_06_EXPERIMENT
+      category: same_event_type
+    - pair: pair_19
+      p: DAY_08/EVENT_05_RESEARCH
+      c: DAY_08/EVENT_06_EXPERIMENT
+      category: consecutive_sessions
+    - pair: pair_20
+      p: DAY_03/EVENT_09_WRAPUP
+      c: DAY_08/EVENT_09_WRAPUP
+      category: same_event_type
+    - pair: pair_21
+      p: DAY_03/EVENT_10_OFF
+      c: DAY_08/EVENT_10_OFF
+      category: same_event_type
+    - pair: pair_22
+      p: DAY_08/EVENT_09_WRAPUP
+      c: DAY_08/EVENT_10_OFF
+      category: consecutive_sessions
+    - pair: pair_23
+      p: DAY_08/EVENT_06_EXPERIMENT
+      c: DAY_09/EVENT_02_MEETING
+      category: different_event_types
+    - pair: pair_24
+      p: DAY_04/EVENT_07_EXPERIMENT
+      c: DAY_09/EVENT_05_EXPERIMENT
+      category: same_event_type
+    - pair: pair_25
+      p: DAY_03/EVENT_10_OFF
+      c: DAY_09/EVENT_06_EXPERIMENT
+      category: different_event_types
+    - pair: pair_26
+      p: DAY_09/EVENT_05_EXPERIMENT
+      c: DAY_09/EVENT_06_EXPERIMENT
+      category: consecutive_sessions
+    - pair: pair_27
+      p: DAY_08/EVENT_01_WORK
+      c: DAY_10/EVENT_03_MEAL
+      category: different_event_types
+    - pair: pair_28
+      p: DAY_10/EVENT_02_MEETING
+      c: DAY_10/EVENT_03_MEAL
+      category: consecutive_sessions
+    - pair: pair_29
+      p: DAY_03/EVENT_07_SNACK
+      c: DAY_10/EVENT_07_SNACK
+      category: same_event_type
+    - pair: pair_30
+      p: DAY_07/EVENT_04_CLEANUP
+      c: DAY_10/EVENT_07_SNACK
+      category: different_event_types
+    - pair: pair_31
+      p: DAY_01/EVENT_02_MEETING
+      c: DAY_15/EVENT_00_OFF
+      category: test_phase
+    - pair: pair_32
+      p: DAY_05/EVENT_09_RESEARCH
+      c: DAY_15/EVENT_02_EXPERIMENT
+      category: test_phase
+    - pair: pair_33
+      p: DAY_09/EVENT_02_MEETING
+      c: DAY_15/EVENT_07_MEETING
+      category: test_phase
+    - pair: pair_34
+      p: DAY_05/EVENT_03_MEAL
+      c: DAY_15/EVENT_08_RESEARCH
+      category: test_phase
+    - pair: pair_35
+      p: DAY_08/EVENT_01_WORK
+      c: DAY_16/EVENT_01_WORK
+      category: test_phase
+    - pair: pair_36
+      p: DAY_07/EVENT_10_OFF
+      c: DAY_16/EVENT_02_MEETING
+      category: test_phase
+    - pair: pair_37
+      p: DAY_07/EVENT_04_CLEANUP
+      c: DAY_16/EVENT_04_CLEANUP
+      category: test_phase
+    - pair: pair_38
+      p: DAY_15/EVENT_04_CLEANUP
+      c: DAY_16/EVENT_08_RESEARCH
+      category: test_phase
+    - pair: pair_39
+      p: DAY_08/EVENT_10_OFF
+      c: DAY_16/EVENT_10_OFF
+      category: test_phase
+    - pair: pair_40
+      p: DAY_16/EVENT_10_OFF
+      c: DAY_25/EVENT_00_OFF
+      category: large_rearrangement
+    - pair: pair_41
+      p: DAY_08/EVENT_01_WORK
+      c: DAY_25/EVENT_02_MEETING
+      category: large_rearrangement
+    - pair: pair_42
+      p: DAY_16/EVENT_01_WORK
+      c: DAY_25/EVENT_04_CLEANUP
+      category: large_rearrangement
+    - pair: pair_43
+      p: DAY_25/EVENT_02_MEETING
+      c: DAY_25/EVENT_04_CLEANUP
+      category: test_phase
+    - pair: pair_44
+      p: DAY_07/EVENT_05_RESEARCH
+      c: DAY_25/EVENT_08_RESEARCH
+      category: large_rearrangement
+    - pair: pair_45
+      p: DAY_10/EVENT_03_MEAL
+      c: DAY_30/EVENT_02_MEETING
+      category: large_rearrangement
+    - pair: pair_46
+      p: DAY_03/EVENT_09_WRAPUP
+      c: DAY_30/EVENT_03_MEAL
+      category: large_rearrangement
+    - pair: pair_47
+      p: DAY_30/EVENT_02_MEETING
+      c: DAY_30/EVENT_03_MEAL
+      category: test_phase
+    - pair: pair_48
+      p: DAY_00/EVENT_01_OFF
+      c: DAY_30/EVENT_08_EXPERIMENT
+      category: large_rearrangement
+    - pair: pair_49
+      p: DAY_15/EVENT_04_CLEANUP
+      c: DAY_30/EVENT_10_OFF
+      category: large_rearrangement
+    - pair: pair_50
+      p: DAY_30/EVENT_08_EXPERIMENT
+      c: DAY_30/EVENT_10_OFF
+      category: test_phase
+  conference_room:
+    sessions:
+    - session: WEEK_01/EVENT_01_C1
+      capture: SPARSE
+    - session: WEEK_01/EVENT_06_R1
+      capture: SPARSE
+    - session: WEEK_01/EVENT_07_C3
+      capture: SPARSE
+    - session: WEEK_02/EVENT_01_F2
+      capture: SPARSE
+    - session: WEEK_02/EVENT_05_V2
+      capture: SPARSE
+    - session: WEEK_02/EVENT_06_C6
+      capture: SPARSE
+    - session: WEEK_02/EVENT_07_R2
+      capture: SPARSE
+    - session: WEEK_03/EVENT_01_C7
+      capture: SPARSE
+    - session: WEEK_03/EVENT_02_F3
+      capture: SPARSE
+    - session: WEEK_03/EVENT_03_D3
+      capture: SPARSE
+    - session: WEEK_04/EVENT_01_F4
+      capture: SPARSE
+    - session: WEEK_04/EVENT_04_V4
+      capture: SPARSE
+    - session: WEEK_05/EVENT_01_F5
+      capture: SPARSE
+    - session: WEEK_05/EVENT_05_C11
+      capture: SPARSE
+    - session: WEEK_06/EVENT_02_C12
+      capture: SPARSE
+    - session: WEEK_06/EVENT_03_D6
+      capture: SPARSE
+    - session: WEEK_07/EVENT_02_F7
+      capture: SPARSE
+    - session: WEEK_07/EVENT_03_D7
+      capture: SPARSE
+    - session: WEEK_08/EVENT_03_D8
+      capture: SPARSE
+    - session: WEEK_08/EVENT_06_R8
+      capture: SPARSE
+    - session: WEEK_09/EVENT_01_F9
+      capture: SPARSE
+    - session: WEEK_10_TEST/EVENT_03_T-V1
+      capture: SPARSE
+    - session: WEEK_10_TEST/EVENT_05_T-C1
+      capture: SPARSE
+    - session: WEEK_11_TEST/EVENT_02_T-D2
+      capture: SPARSE
+    - session: WEEK_11_TEST/EVENT_04_T-R2
+      capture: SPARSE
+    pairs:
+    - pair: pair_01
+      p: WEEK_01/EVENT_07_C3
+      c: WEEK_02/EVENT_01_F2
+      category: consecutive_sessions
+    - pair: pair_02
+      p: WEEK_01/EVENT_01_C1
+      c: WEEK_02/EVENT_06_C6
+      category: same_event_type
+    - pair: pair_03
+      p: WEEK_02/EVENT_05_V2
+      c: WEEK_02/EVENT_06_C6
+      category: consecutive_sessions
+    - pair: pair_04
+      p: WEEK_01/EVENT_06_R1
+      c: WEEK_02/EVENT_07_R2
+      category: same_event_type
+    - pair: pair_05
+      p: WEEK_02/EVENT_01_F2
+      c: WEEK_03/EVENT_01_C7
+      category: large_rearrangement
+    - pair: pair_06
+      p: WEEK_02/EVENT_07_R2
+      c: WEEK_03/EVENT_01_C7
+      category: consecutive_sessions
+    - pair: pair_07
+      p: WEEK_03/EVENT_02_F3
+      c: WEEK_03/EVENT_03_D3
+      category: large_rearrangement
+    - pair: pair_08
+      p: WEEK_03/EVENT_03_D3
+      c: WEEK_04/EVENT_04_V4
+      category: different_event_types
+    - pair: pair_09
+      p: WEEK_02/EVENT_05_V2
+      c: WEEK_05/EVENT_01_F5
+      category: large_rearrangement
+    - pair: pair_10
+      p: WEEK_02/EVENT_05_V2
+      c: WEEK_06/EVENT_02_C12
+      category: different_event_types
+    - pair: pair_11
+      p: WEEK_03/EVENT_01_C7
+      c: WEEK_06/EVENT_02_C12
+      category: same_event_type
+    - pair: pair_12
+      p: WEEK_05/EVENT_01_F5
+      c: WEEK_06/EVENT_03_D6
+      category: different_event_types
+    - pair: pair_13
+      p: WEEK_06/EVENT_02_C12
+      c: WEEK_06/EVENT_03_D6
+      category: consecutive_sessions
+    - pair: pair_14
+      p: WEEK_06/EVENT_03_D6
+      c: WEEK_07/EVENT_03_D7
+      category: same_event_type
+    - pair: pair_15
+      p: WEEK_07/EVENT_02_F7
+      c: WEEK_07/EVENT_03_D7
+      category: consecutive_sessions
+    - pair: pair_16
+      p: WEEK_01/EVENT_06_R1
+      c: WEEK_08/EVENT_03_D8
+      category: different_event_types
+    - pair: pair_17
+      p: WEEK_04/EVENT_01_F4
+      c: WEEK_08/EVENT_06_R8
+      category: different_event_types
+    - pair: pair_18
+      p: WEEK_04/EVENT_01_F4
+      c: WEEK_09/EVENT_01_F9
+      category: same_event_type
+    - pair: pair_19
+      p: WEEK_08/EVENT_03_D8
+      c: WEEK_09/EVENT_01_F9
+      category: large_rearrangement
+    - pair: pair_20
+      p: WEEK_05/EVENT_01_F5
+      c: WEEK_10_TEST/EVENT_05_T-C1
+      category: test_phase
+    - pair: pair_21
+      p: WEEK_08/EVENT_06_R8
+      c: WEEK_10_TEST/EVENT_05_T-C1
+      category: test_phase
+    - pair: pair_22
+      p: WEEK_10_TEST/EVENT_03_T-V1
+      c: WEEK_10_TEST/EVENT_05_T-C1
+      category: test_phase
+    - pair: pair_23
+      p: WEEK_10_TEST/EVENT_03_T-V1
+      c: WEEK_11_TEST/EVENT_02_T-D2
+      category: test_phase
+    - pair: pair_24
+      p: WEEK_05/EVENT_05_C11
+      c: WEEK_11_TEST/EVENT_04_T-R2
+      category: test_phase
+    - pair: pair_25
+      p: WEEK_11_TEST/EVENT_02_T-D2
+      c: WEEK_11_TEST/EVENT_04_T-R2
+      category: test_phase

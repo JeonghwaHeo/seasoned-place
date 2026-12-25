@@ -1,0 +1,12 @@
+# ST3 seasoned retrodiction: evaluation config.
+# Copy it, set the paths and the fields of your result, then run `python scripts/evaluate.py configs/st3.yaml`.
+task: st3
+name: LLM + time + events
+dataset:
+  office: data/seasoned_place/office
+  conference_room: data/seasoned_place/conference_room
+ground_truth: data/ground_truth
+outputs:
+  - results/llm/st3
+result: results/scores/st3_llm_time_events.json
+random_reference: false                         # true: also report the expected scores of a random event type

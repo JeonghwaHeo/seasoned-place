@@ -1,0 +1,17 @@
+# CT2 cross-session change: evaluation config (filled in for the reference system).
+# Copy it, set the paths and the fields of your result, then run `python scripts/evaluate.py configs/ct2.yaml`.
+task: ct2
+name: Ours (estimated trajectories)
+dataset:
+  office: data/seasoned_place/office
+  conference_room: data/seasoned_place/conference_room
+ground_truth: data/ground_truth
+outputs:
+  - results/ours/ct2
+result: results/scores/ct2_ours.json
+trajectory: estimated                           # estimated (trajectory_p/, trajectory_c/ in each pair folder)
+                                                # | provided_orbslam3 | ground_truth
+trajectory_maps: all                            # all | first
+output_scope: all_objects                       # all_objects | changed_objects_only (only changed objects output)
+rgb_only: false
+map_alignment: trajectory_fit                   # trajectory_fit | none (maps already in the room frame)

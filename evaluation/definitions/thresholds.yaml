@@ -1,0 +1,41 @@
+# Fixed values of the benchmark (supplementary Sec. C.5 and Tab. 16). Scores computed with other values are marked
+# "definitions modified" in the score file.
+version: 1
+
+scoring_ground_truth:              # observed surface and observable instances (Sec. C.5, "Scoring ground truth")
+  frame_step: 1                    # frames used: RGB index divisible by frame_step, with a paired depth frame
+  voxel_m: 0.025                   # mesh voxels
+  voxel_origin_m: [0.0, 0.0, 0.0]
+  surface_sample_step_m: 0.0125    # surface samples per triangle when voxelising the semantic mesh
+  max_depth_m: 4.0
+  depth_tolerance_abs_m: 0.04      # a pixel is valid when |measured - rendered| <= 0.04 m + 3 % of the depth
+  depth_tolerance_rel: 0.03
+  boundary_px: 2                   # band around instance boundaries
+  observable_min_pixels: 200       # an instance is observable with >= 200 valid pixels ...
+  observable_min_frames: 15        # ... in >= 15 frames
+  observed_voxel_min_frames: 1
+  place_min_pixels: 200            # removed / added: the place is observed in the other session
+  place_min_frames: 15
+
+trajectory:                        # Sec. C.5, "Trajectory"
+  gt_time_tolerance_ms: 0.5        # a pose within this time of a ground-truth pose is compared with that pose ...
+  gt_max_gap_s: 0.1                # ... otherwise with the ground truth interpolated between poses at most this far apart
+  min_fit_poses: 3                 # fewer -> the first pose is used to place the trajectory
+  rpe_path_length_m: 3.0
+  divergence_ape_m: 1.0            # a session whose APE after the fit exceeds this has diverged
+
+instance_f1:                       # Sec. C.5, "Instance F1"
+  cover_radius_m: 0.035            # a predicted object covers the observed voxels within this distance of its points
+  iou_thresholds: [0.25, 0.50]
+  ignore_fraction: 0.80            # unmatched prediction lying >= 80 % on unscored surfaces is ignored
+
+matching:                          # Sec. C.5, "Matching"
+  linking_iou: 0.25
+  fragment_min_share: 0.50
+
+change_labels:                     # Sec. C.5, "Change labels"
+  move_m: 0.10
+  move_deg: 10.0
+
+motion_accuracy:                   # Sec. C.5, "Motion accuracy"
+  tolerances_m_deg: [[0.10, 10.0], [0.20, 20.0]]

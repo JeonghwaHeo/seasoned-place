@@ -1,0 +1,374 @@
+description: 'ST set: pairs (p, c) of consecutively captured sessions. ID pairs are evaluated at the true visit times; OOD
+  pairs at the visit times of another pair (time_from), shifted by whole days (office) or whole weeks (conference room) to
+  just after the true visit time of c.'
+places:
+  office:
+    pairs:
+    - pair: id_01
+      split: ID
+      p: DAY_09/EVENT_10_OFF
+      c: DAY_10/EVENT_01_WORK
+      st2_visible_region: Lab
+      t_p_eval: '2026-09-10T18:00:00'
+      t_c_eval: '2026-09-11T09:00:00'
+    - pair: id_02
+      split: ID
+      p: DAY_10/EVENT_01_WORK
+      c: DAY_10/EVENT_02_MEETING
+      st2_visible_region: Office
+      t_p_eval: '2026-09-11T09:00:00'
+      t_c_eval: '2026-09-11T10:00:00'
+    - pair: id_03
+      split: ID
+      p: DAY_10/EVENT_02_MEETING
+      c: DAY_10/EVENT_03_MEAL
+      st2_visible_region: Lab
+      t_p_eval: '2026-09-11T10:00:00'
+      t_c_eval: '2026-09-11T11:00:00'
+    - pair: id_04
+      split: ID
+      p: DAY_10/EVENT_03_MEAL
+      c: DAY_10/EVENT_04_CLEANUP
+      st2_visible_region: Office
+      t_p_eval: '2026-09-11T11:00:00'
+      t_c_eval: '2026-09-11T12:00:00'
+    - pair: id_05
+      split: ID
+      p: DAY_10/EVENT_04_CLEANUP
+      c: DAY_10/EVENT_05_RESEARCH
+      st2_visible_region: Lounge
+      t_p_eval: '2026-09-11T12:00:00'
+      t_c_eval: '2026-09-11T13:00:00'
+    - pair: id_06
+      split: ID
+      p: DAY_10/EVENT_05_RESEARCH
+      c: DAY_10/EVENT_06_RESEARCH
+      st2_visible_region: Lounge
+      t_p_eval: '2026-09-11T13:00:00'
+      t_c_eval: '2026-09-11T14:00:00'
+    - pair: id_07
+      split: ID
+      p: DAY_10/EVENT_06_RESEARCH
+      c: DAY_10/EVENT_07_SNACK
+      st2_visible_region: Office
+      t_p_eval: '2026-09-11T14:00:00'
+      t_c_eval: '2026-09-11T15:00:00'
+    - pair: id_08
+      split: ID
+      p: DAY_10/EVENT_07_SNACK
+      c: DAY_10/EVENT_08_RESEARCH
+      st2_visible_region: Lab
+      t_p_eval: '2026-09-11T15:00:00'
+      t_c_eval: '2026-09-11T16:00:00'
+    - pair: id_09
+      split: ID
+      p: DAY_10/EVENT_08_RESEARCH
+      c: DAY_10/EVENT_09_RESEARCH
+      st2_visible_region: Lounge
+      t_p_eval: '2026-09-11T16:00:00'
+      t_c_eval: '2026-09-11T17:00:00'
+    - pair: id_10
+      split: ID
+      p: DAY_10/EVENT_09_RESEARCH
+      c: DAY_10/EVENT_10_OFF
+      st2_visible_region: Lab
+      t_p_eval: '2026-09-11T17:00:00'
+      t_c_eval: '2026-09-11T18:00:00'
+    - pair: ood_01
+      split: OOD
+      p: DAY_15/EVENT_00_OFF
+      c: DAY_15/EVENT_02_EXPERIMENT
+      st2_visible_region: Lounge
+      time_from:
+        p: DAY_09/EVENT_02_MEETING
+        c: DAY_09/EVENT_03_MEAL
+      t_p_eval: '2026-09-19T10:00:00'
+      t_c_eval: '2026-09-19T11:00:00'
+    - pair: ood_02
+      split: OOD
+      p: DAY_15/EVENT_02_EXPERIMENT
+      c: DAY_15/EVENT_04_CLEANUP
+      st2_visible_region: Office
+      time_from:
+        p: DAY_10/EVENT_01_WORK
+        c: DAY_10/EVENT_02_MEETING
+      t_p_eval: '2026-09-19T09:00:00'
+      t_c_eval: '2026-09-19T10:00:00'
+    - pair: ood_03
+      split: OOD
+      p: DAY_15/EVENT_04_CLEANUP
+      c: DAY_15/EVENT_07_MEETING
+      st2_visible_region: Office
+      time_from:
+        p: DAY_10/EVENT_03_MEAL
+        c: DAY_10/EVENT_04_CLEANUP
+      t_p_eval: '2026-09-19T11:00:00'
+      t_c_eval: '2026-09-19T12:00:00'
+    - pair: ood_04
+      split: OOD
+      p: DAY_15/EVENT_07_MEETING
+      c: DAY_15/EVENT_08_RESEARCH
+      st2_visible_region: Lab
+      time_from:
+        p: DAY_05/EVENT_06_EXPERIMENT
+        c: DAY_05/EVENT_07_SNACK
+      t_p_eval: '2026-09-19T14:00:00'
+      t_c_eval: '2026-09-19T15:00:00'
+    - pair: ood_05
+      split: OOD
+      p: DAY_15/EVENT_08_RESEARCH
+      c: DAY_16/EVENT_01_WORK
+      st2_visible_region: Lounge
+      time_from:
+        p: DAY_07/EVENT_01_WORK
+        c: DAY_07/EVENT_02_MEETING
+      t_p_eval: '2026-09-22T09:00:00'
+      t_c_eval: '2026-09-22T10:00:00'
+    - pair: ood_06
+      split: OOD
+      p: DAY_16/EVENT_01_WORK
+      c: DAY_16/EVENT_02_MEETING
+      st2_visible_region: Office
+      time_from:
+        p: DAY_07/EVENT_07_SNACK
+        c: DAY_07/EVENT_08_CLEANUP
+      t_p_eval: '2026-09-22T15:00:00'
+      t_c_eval: '2026-09-22T16:00:00'
+    - pair: ood_07
+      split: OOD
+      p: DAY_16/EVENT_02_MEETING
+      c: DAY_16/EVENT_04_CLEANUP
+      st2_visible_region: Lab
+      time_from:
+        p: DAY_09/EVENT_01_WORK
+        c: DAY_09/EVENT_02_MEETING
+      t_p_eval: '2026-09-22T09:00:00'
+      t_c_eval: '2026-09-22T10:00:00'
+    - pair: ood_08
+      split: OOD
+      p: DAY_16/EVENT_04_CLEANUP
+      c: DAY_16/EVENT_08_RESEARCH
+      st2_visible_region: Lounge
+      time_from:
+        p: DAY_06/EVENT_08_EXPERIMENT
+        c: DAY_06/EVENT_09_EXPERIMENT
+      t_p_eval: '2026-09-22T16:00:00'
+      t_c_eval: '2026-09-22T17:00:00'
+    - pair: ood_09
+      split: OOD
+      p: DAY_16/EVENT_08_RESEARCH
+      c: DAY_16/EVENT_10_OFF
+      st2_visible_region: Lounge
+      time_from:
+        p: DAY_04/EVENT_06_RESEARCH
+        c: DAY_04/EVENT_07_EXPERIMENT
+      t_p_eval: '2026-09-22T14:00:00'
+      t_c_eval: '2026-09-22T15:00:00'
+    - pair: ood_10
+      split: OOD
+      p: DAY_25/EVENT_00_OFF
+      c: DAY_25/EVENT_02_MEETING
+      st2_visible_region: Office
+      time_from:
+        p: DAY_08/EVENT_01_WORK
+        c: DAY_08/EVENT_02_MEETING
+      t_p_eval: '2026-10-03T09:00:00'
+      t_c_eval: '2026-10-03T10:00:00'
+    - pair: ood_11
+      split: OOD
+      p: DAY_25/EVENT_02_MEETING
+      c: DAY_25/EVENT_04_CLEANUP
+      st2_visible_region: Office
+      time_from:
+        p: DAY_04/EVENT_01_WORK
+        c: DAY_04/EVENT_02_MEETING
+      t_p_eval: '2026-10-03T09:00:00'
+      t_c_eval: '2026-10-03T10:00:00'
+    - pair: ood_12
+      split: OOD
+      p: DAY_25/EVENT_04_CLEANUP
+      c: DAY_25/EVENT_08_RESEARCH
+      st2_visible_region: Lounge
+      time_from:
+        p: DAY_07/EVENT_06_EXPERIMENT
+        c: DAY_07/EVENT_07_SNACK
+      t_p_eval: '2026-10-03T14:00:00'
+      t_c_eval: '2026-10-03T15:00:00'
+    - pair: ood_13
+      split: OOD
+      p: DAY_30/EVENT_02_MEETING
+      c: DAY_30/EVENT_03_MEAL
+      st2_visible_region: Office
+      time_from:
+        p: DAY_30/EVENT_08_EXPERIMENT
+        c: DAY_30/EVENT_10_OFF
+      t_p_eval: '2026-10-10T16:00:00'
+      t_c_eval: '2026-10-10T18:00:00'
+    - pair: ood_14
+      split: OOD
+      p: DAY_30/EVENT_03_MEAL
+      c: DAY_30/EVENT_08_EXPERIMENT
+      st2_visible_region: Lounge
+      time_from:
+        p: DAY_16/EVENT_01_WORK
+        c: DAY_16/EVENT_02_MEETING
+      t_p_eval: '2026-10-10T09:00:00'
+      t_c_eval: '2026-10-10T10:00:00'
+    - pair: ood_15
+      split: OOD
+      p: DAY_30/EVENT_08_EXPERIMENT
+      c: DAY_30/EVENT_10_OFF
+      st2_visible_region: Lab
+      time_from:
+        p: DAY_09/EVENT_03_MEAL
+        c: DAY_09/EVENT_04_CLEANUP
+      t_p_eval: '2026-10-10T11:00:00'
+      t_c_eval: '2026-10-10T12:00:00'
+  conference_room:
+    pairs:
+    - pair: id_01
+      split: ID
+      p: WEEK_07/EVENT_07_R7
+      c: WEEK_08/EVENT_01_F8
+      st2_visible_region: front
+      t_p_eval: '2026-10-15T11:00:00'
+      t_c_eval: '2026-10-19T22:00:00'
+    - pair: id_02
+      split: ID
+      p: WEEK_08/EVENT_01_F8
+      c: WEEK_08/EVENT_02_C17
+      st2_visible_region: center
+      t_p_eval: '2026-10-19T22:00:00'
+      t_c_eval: '2026-10-20T19:00:00'
+    - pair: id_03
+      split: ID
+      p: WEEK_08/EVENT_02_C17
+      c: WEEK_08/EVENT_03_D8
+      st2_visible_region: side
+      t_p_eval: '2026-10-20T19:00:00'
+      t_c_eval: '2026-10-20T21:00:00'
+    - pair: id_04
+      split: ID
+      p: WEEK_08/EVENT_03_D8
+      c: WEEK_08/EVENT_04_V8
+      st2_visible_region: front
+      t_p_eval: '2026-10-20T21:00:00'
+      t_c_eval: '2026-10-21T21:00:00'
+    - pair: id_05
+      split: ID
+      p: WEEK_08/EVENT_04_V8
+      c: WEEK_08/EVENT_05_C18
+      st2_visible_region: side
+      t_p_eval: '2026-10-21T21:00:00'
+      t_c_eval: '2026-10-22T09:00:00'
+    - pair: id_06
+      split: ID
+      p: WEEK_08/EVENT_05_C18
+      c: WEEK_08/EVENT_06_R8
+      st2_visible_region: center
+      t_p_eval: '2026-10-22T09:00:00'
+      t_c_eval: '2026-10-22T11:00:00'
+    - pair: id_07
+      split: ID
+      p: WEEK_08/EVENT_06_R8
+      c: WEEK_09/EVENT_01_F9
+      st2_visible_region: side
+      t_p_eval: '2026-10-22T11:00:00'
+      t_c_eval: '2026-10-26T22:00:00'
+    - pair: id_08
+      split: ID
+      p: WEEK_09/EVENT_01_F9
+      c: WEEK_09/EVENT_02_C19
+      st2_visible_region: front
+      t_p_eval: '2026-10-26T22:00:00'
+      t_c_eval: '2026-10-26T23:00:00'
+    - pair: ood_01
+      split: OOD
+      p: WEEK_09/EVENT_02_C19
+      c: WEEK_10_TEST/EVENT_01_T-F1
+      st2_visible_region: center
+      time_from:
+        p: WEEK_09/EVENT_01_F9
+        c: WEEK_09/EVENT_02_C19
+      t_p_eval: '2026-11-02T22:00:00'
+      t_c_eval: '2026-11-02T23:00:00'
+    - pair: ood_02
+      split: OOD
+      p: WEEK_10_TEST/EVENT_01_T-F1
+      c: WEEK_10_TEST/EVENT_02_T-D1
+      st2_visible_region: side
+      time_from:
+        p: WEEK_07/EVENT_05_V7
+        c: WEEK_07/EVENT_06_C16
+      t_p_eval: '2026-11-04T21:00:00'
+      t_c_eval: '2026-11-04T22:00:00'
+    - pair: ood_03
+      split: OOD
+      p: WEEK_10_TEST/EVENT_02_T-D1
+      c: WEEK_10_TEST/EVENT_03_T-V1
+      st2_visible_region: front
+      time_from:
+        p: WEEK_05/EVENT_05_C11
+        c: WEEK_05/EVENT_06_R5
+      t_p_eval: '2026-11-05T09:00:00'
+      t_c_eval: '2026-11-05T11:00:00'
+    - pair: ood_04
+      split: OOD
+      p: WEEK_10_TEST/EVENT_03_T-V1
+      c: WEEK_10_TEST/EVENT_04_T-R1
+      st2_visible_region: center
+      time_from:
+        p: WEEK_06/EVENT_02_C12
+        c: WEEK_06/EVENT_03_D6
+      t_p_eval: '2026-11-10T19:00:00'
+      t_c_eval: '2026-11-10T21:00:00'
+    - pair: ood_05
+      split: OOD
+      p: WEEK_10_TEST/EVENT_04_T-R1
+      c: WEEK_10_TEST/EVENT_05_T-C1
+      st2_visible_region: center
+      time_from:
+        p: WEEK_04/EVENT_04_V4
+        c: WEEK_04/EVENT_05_R4
+      t_p_eval: '2026-11-11T21:00:00'
+      t_c_eval: '2026-11-12T11:00:00'
+    - pair: ood_06
+      split: OOD
+      p: WEEK_10_TEST/EVENT_05_T-C1
+      c: WEEK_11_TEST/EVENT_01_T-F2
+      st2_visible_region: front
+      time_from:
+        p: WEEK_04/EVENT_01_F4
+        c: WEEK_04/EVENT_02_D4
+      t_p_eval: '2026-11-09T22:00:00'
+      t_c_eval: '2026-11-10T21:00:00'
+    - pair: ood_07
+      split: OOD
+      p: WEEK_11_TEST/EVENT_01_T-F2
+      c: WEEK_11_TEST/EVENT_02_T-D2
+      st2_visible_region: side
+      time_from:
+        p: WEEK_06/EVENT_01_F6
+        c: WEEK_06/EVENT_02_C12
+      t_p_eval: '2026-11-16T22:00:00'
+      t_c_eval: '2026-11-17T19:00:00'
+    - pair: ood_08
+      split: OOD
+      p: WEEK_11_TEST/EVENT_02_T-D2
+      c: WEEK_11_TEST/EVENT_03_T-V2
+      st2_visible_region: side
+      time_from:
+        p: WEEK_03/EVENT_01_C7
+        c: WEEK_03/EVENT_02_F3
+      t_p_eval: '2026-11-16T10:00:00'
+      t_c_eval: '2026-11-16T22:00:00'
+    - pair: ood_09
+      split: OOD
+      p: WEEK_11_TEST/EVENT_03_T-V2
+      c: WEEK_11_TEST/EVENT_04_T-R2
+      st2_visible_region: center
+      time_from:
+        p: WEEK_09/EVENT_02_C19
+        c: WEEK_10_TEST/EVENT_01_T-F1
+      t_p_eval: '2026-11-16T23:00:00'
+      t_c_eval: '2026-11-23T12:00:00'

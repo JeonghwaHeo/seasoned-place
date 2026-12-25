@@ -1,0 +1,17 @@
+# CT1 semantic SLAM / mapping: evaluation config (filled in for the reference system, SLAM setting).
+# Copy it, set the paths and the fields of your result, then run `python scripts/evaluate.py configs/ct1.yaml`.
+task: ct1
+name: Ours (SLAM)
+dataset:
+  office: data/seasoned_place/office
+  conference_room: data/seasoned_place/conference_room
+ground_truth: data/ground_truth                 # folder written by `python scripts/build.py`
+outputs:                                        # one folder per seed; metrics are averaged over seeds
+  - results/ours/ct1
+result: results/scores/ct1_ours.json
+setting: slam                                   # slam | mapping (ground-truth trajectory given)
+trajectory: estimated                           # estimated (trajectory_<k>.txt in each session folder)
+                                                # | provided_orbslam3 | ground_truth (mapping setting)
+trajectory_maps: all                            # all: every map of a trajectory is scored | first: only the first map
+rgb_only: false                                 # true: trajectories and maps are fitted with Sim(3)
+exclude_all_failed_sessions: true               # false: only diverged sessions are left out of APE / RPE

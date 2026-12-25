@@ -1,0 +1,13 @@
+# ST2 seasoned prediction: evaluation config.
+# Copy it, set the paths and the fields of your result, then run `python scripts/evaluate.py configs/st2.yaml`.
+task: st2
+name: LLM + time + events
+dataset:
+  office: data/seasoned_place/office
+  conference_room: data/seasoned_place/conference_room
+ground_truth: data/ground_truth
+outputs:                                        # one folder per seed
+  - results/llm/st2/seed0
+  - results/llm/st2/seed1
+  - results/llm/st2/seed2
+result: results/scores/st2_llm_time_events.json
